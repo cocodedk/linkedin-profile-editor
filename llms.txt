@@ -24,7 +24,7 @@ Then invoke the skill in Claude Code when automating LinkedIn profile edits.
 
 ## License
 
-Apache-2.0 | © 2026 [Cocode](https://cocode.dk)
+MITNC-1.0 | © 2026 [Cocode](https://cocode.dk)
 
 ## License
 
